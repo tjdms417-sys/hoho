@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --toss-blue: #3182f6;
+  --toss-blue-soft: #e8f3ff;
+  --surface: #f2f4f6;
+  --surface-hover: #f9fafb;
+  --text-primary: #191f28;
+  --text-secondary: #6b7684;
+  --border: #e5e8eb;
+  --shadow-card: 0 8px 24px rgba(0, 27, 55, 0.08);
+}
+
+@theme inline {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--surface);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--toss-blue-soft);
+  color: var(--toss-blue);
+}
